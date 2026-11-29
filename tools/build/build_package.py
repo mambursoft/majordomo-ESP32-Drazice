@@ -29,6 +29,7 @@ PACKAGE_FILES = [
     "languages",
     "scripts",
     "tests",
+    "img",
     "modinfo.json",
 ]
 # Repo-level docs/licences shipped alongside.
